@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Augment Anything | AI development, consulting and architecture</title>
+<meta name="description" content="Augment Anything designs, builds and integrates AI solutions on Microsoft Azure and SAP BTP. Human-led AI development, consulting and architecture for UK organisations.">
+<meta property="og:title" content="Augment Anything | Build AI solutions. Create impact.">
+<meta property="og:description" content="AI development, consulting and architecture on Microsoft Azure and SAP BTP.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://augmentanything.co.uk/">
+<meta name="theme-color" content="#0b1b3f">
+<link rel="canonical" href="https://augmentanything.co.uk/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpolygon points='60,6 106.8,33 106.8,87 60,114 13.2,87 13.2,33' fill='%2322c7d8'/%3E%3Cpolygon points='60,17 97.3,38.5 97.3,81.5 60,103 22.7,81.5 22.7,38.5' fill='%231f6fe0'/%3E%3Cpath d='M36 60L60 38M36 60L60 82M60 38L84 60M60 82L84 60' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='36' cy='60' r='9' fill='white'/%3E%3Ccircle cx='60' cy='38' r='9' fill='white'/%3E%3Ccircle cx='60' cy='82' r='9' fill='white'/%3E%3Ccircle cx='84' cy='60' r='9' fill='white'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Augment Anything Ltd","url":"https://augmentanything.co.uk/","description":"AI development, consulting and architecture on Microsoft Azure and SAP BTP."}
+</script>
+<style>
+:root{
+  --purple:#1e3a8a;--purple-dark:#081633;--purple-soft:#16336b;
+  --red:#0b7f8c;--red-bright:#22c7d8;
+  --ink:#eaf1ff;--muted:#a9bbdc;--line:#24407f;--bg:#0c1d44;--bg-alt:#0f2452;--card:#132b5e;--head:#ffffff;
+  --radius:14px;--max:1120px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#0f1a33;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--red-bright);outline-offset:3px;border-radius:6px}
+
+header.site{position:sticky;top:0;z-index:50;background:rgba(8,22,51,.94);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:21px;letter-spacing:-.01em;line-height:1.05}
+.brand svg{width:52px;height:52px;flex:none}
+.brand .a{color:var(--red-bright)}.brand .b{color:#7fa8f5}
+.brand span{display:block}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;align-items:center}
+nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--red-bright)}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#09666f}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+nav .btn{padding:9px 18px;font-size:15px;color:#fff}
+.menu{display:none;background:none;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:inherit;font-size:15px;cursor:pointer}
+
+.hero{background:var(--purple-dark);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:48px;align-items:center;padding-top:104px;padding-bottom:104px}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#8ceaf2;margin:0 0 18px}
+h1{font-size:clamp(38px,5.4vw,62px);line-height:1.04;letter-spacing:-.025em;margin:0 0 22px;font-weight:750}
+h1 em{font-style:normal;color:var(--red-bright)}
+.lead{font-size:19px;color:#cbd9f2;max-width:34em;margin:0 0 32px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.hero-art{width:100%;max-width:440px;justify-self:end}
+.trust{background:var(--purple);color:#e3ecfb}
+.trust ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center;font-size:15px;font-weight:500}
+.trust b{color:#fff}
+
+section{padding:88px 0}
+section.alt{background:var(--bg-alt)}
+.sec-head{max-width:700px;margin:0 0 48px}
+.kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--red-bright);margin:0 0 12px}
+h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px;font-weight:720;color:var(--head)}
+.sec-head p{color:var(--muted);font-size:18px;margin:0}
+h3{font-size:20px;margin:0 0 10px;letter-spacing:-.01em;color:var(--head)}
+
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.card .ico{width:46px;height:46px;border-radius:12px;background:var(--purple-soft);display:grid;place-items:center;margin-bottom:18px}
+.card .ico svg{width:24px;height:24px;stroke:var(--red-bright);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card p{margin:0 0 14px;color:var(--muted)}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{position:relative;padding-left:22px;margin:7px 0;font-size:15.5px}
+.card li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--red-bright)}
+
+.platform{border-top:5px solid #3f6bc4}
+.platform.sap{border-top-color:var(--red-bright)}
+.platform h3{font-size:22px}
+.note{font-size:13.5px;color:var(--muted);margin-top:24px}
+
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{position:relative;padding:28px 24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--purple);color:#fff;font-weight:700;font-size:15px;margin-bottom:16px}
+.step p{margin:0;color:var(--muted);font-size:15.5px}
+
+.use{padding:22px 24px;border-left:4px solid var(--red-bright);background:var(--card);border-radius:0 var(--radius) var(--radius) 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.use h3{font-size:18px;margin-bottom:6px}
+.use p{margin:0;color:var(--muted);font-size:15.5px}
+
+.why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.pillars{display:grid;gap:22px}
+.pillar h3{margin-bottom:6px}
+.pillar p{margin:0;color:var(--muted)}
+
+.contact{background:var(--purple);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#cbd9f2;max-width:36em;margin:0 auto 30px;font-size:18px}
+.contact .mail{display:block;margin-top:22px;font-size:17px;color:#8ceaf2}
+
+footer{background:#050d22;color:#a9b7d6;padding:40px 0;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer b{color:#fff}
+footer p{margin:0 0 6px}
+
+@media (max-width:900px){
+  .hero .wrap,.why{grid-template-columns:1fr}
+  .hero-art{justify-self:center;max-width:320px;order:-1}
+  .g3,.steps{grid-template-columns:repeat(2,1fr)}
+  .trust ul{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:64px 0}
+  .g2,.g3,.steps{grid-template-columns:1fr}
+  .menu{display:block}
+  nav ul{display:none;position:absolute;left:0;right:0;top:68px;background:#081633;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 24px 18px;align-items:flex-start}
+  nav ul.open{display:flex}
+  nav li{width:100%;padding:12px 0;border-bottom:1px solid var(--line)}
+  nav li:last-child{border:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Augment Anything home">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <polygon points="60,6 106.8,33 106.8,87 60,114 13.2,87 13.2,33" fill="#22c7d8"/>
+        <polygon points="60,17 97.3,38.5 97.3,81.5 60,103 22.7,81.5 22.7,38.5" fill="#eaf2ff"/>
+        <g stroke-width="4.5" stroke-linecap="round" fill="none"><path d="M36 60L60 38M36 60L60 82" stroke="#0e9fb3"/><path d="M60 38L84 60M60 82L84 60" stroke="#2f6df0"/><path d="M60 38L60 82" stroke="#0a1d4a"/></g>
+        <circle cx="36" cy="60" r="8" fill="#0e9fb3"/><circle cx="84" cy="60" r="8" fill="#2f6df0"/><circle cx="60" cy="38" r="8" fill="#0a1d4a"/><circle cx="60" cy="82" r="8" fill="#0a1d4a"/>
+      </svg>
+      <span><span class="a">augment</span><span class="b">anything</span></span>
+    </a>
+    <nav aria-label="Main">
+      <button class="menu" aria-expanded="false" aria-controls="navlist">Menu</button>
+      <ul id="navlist">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#platforms">Platforms</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#use-cases">Use cases</a></li>
+        <li><a class="btn btn-red" href="#contact">Get in touch</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">AI development · consulting · architecture</p>
+      <h1>Build AI solutions. <em>Create impact.</em></h1>
+      <p class="lead">Augment Anything helps organisations design, build and integrate AI on Microsoft Azure and SAP BTP, with senior human expertise guiding every autonomous agent we deploy.</p>
+      <div class="cta-row">
+        <a class="btn btn-red" href="#contact">Talk about your use case</a>
+        <a class="btn btn-ghost" href="#services">See what we do</a>
+      </div>
+    </div>
+  </div>
+  <div class="trust">
+    <div class="wrap">
+      <ul>
+        <li><b>5+ years</b> in applied AI</li>
+        <li><b>Azure</b> and <b>SAP BTP</b></li>
+        <li><b>Human-led,</b> agent-powered</li>
+        <li><b>UK</b> limited company</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">What we do</p>
+      <h2>From the first use case to production</h2>
+      <p>We work across the whole path: deciding where AI pays off, designing the architecture, building it and connecting it to the systems you already run.</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+        <h3>AI development</h3>
+        <p>Production-grade AI applications and agents, built to be secure, observable and maintainable.</p>
+        <ul><li>Generative AI applications and copilots</li><li>Agentic workflows with human approval steps</li><li>Retrieval-augmented knowledge assistants</li><li>APIs, evaluation and monitoring</li></ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 00-3.5 10.9V17h7v-3.1A6 6 0 0012 3zM9.5 20.5h5"/></svg></div>
+        <h3>AI consulting and strategy</h3>
+        <p>Practical advice that ends in a plan you can act on, not a slide deck that sits on a shelf.</p>
+        <ul><li>Use case discovery and prioritisation</li><li>Business case and value assessment</li><li>Roadmaps, governance and risk</li><li>Build, buy or partner decisions</li></ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg></div>
+        <h3>AI architecture</h3>
+        <p>Reference architectures that fit your landscape, security model and budget.</p>
+        <ul><li>Solution and platform architecture</li><li>Data, identity and security design</li><li>Cost, performance and scale planning</li><li>Architecture reviews and second opinions</li></ul>
+      </article>
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 8h12M12 4l4 4-4 4M20 16H8M12 12l-4 4 4 4"/></svg></div>
+        <h3>Integration and migration</h3>
+        <p>Connect AI to your core systems and move existing workloads without disrupting the business.</p>
+        <ul><li>Embedding AI in existing applications</li><li>Connecting ERP, CRM and data platforms</li><li>Legacy automation migrated to modern AI</li><li>Phased rollout and handover</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="platforms">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Platforms</p>
+      <h2>Built where your business already runs</h2>
+      <p>We design for the cloud platforms enterprises use today, so AI plugs into your existing security, data and operations.</p>
+    </div>
+    <div class="grid g2">
+      <article class="card platform">
+        <h3>Microsoft Azure</h3>
+        <p>Cloud-native AI solutions on Azure.</p>
+        <ul><li>Azure OpenAI Service and AI model hosting</li><li>Azure AI Search for retrieval and knowledge</li><li>Functions, Container Apps and API Management</li><li>Entra ID, networking and security by design</li></ul>
+      </article>
+      <article class="card platform sap">
+        <h3>SAP Business Technology Platform</h3>
+        <p>AI that works with your SAP landscape.</p>
+        <ul><li>SAP AI Core and generative AI services</li><li>Extensions and side-by-side applications</li><li>SAP Integration Suite connectivity</li><li>Process automation around SAP data</li></ul>
+      </article>
+    </div>
+    <p class="note">Microsoft Azure and SAP BTP are trademarks of their respective owners. Augment Anything Ltd is an independent company and is not affiliated with or endorsed by Microsoft or SAP.</p>
+  </div>
+</section>
+
+<section id="approach">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">How we work</p>
+      <h2>A clear path from idea to impact</h2>
+      <p>Short, visible stages, so you see value early and keep control of every decision.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Discover</h3><p>We map your processes, data and goals, then shortlist the use cases worth building.</p></div>
+      <div class="step"><h3>Design</h3><p>We define the architecture, guardrails and success measures before any code is written.</p></div>
+      <div class="step"><h3>Deliver</h3><p>We build in small increments, with testing and evaluation at each step.</p></div>
+      <div class="step"><h3>Scale</h3><p>We integrate, monitor and hand over, so your team can run and extend the solution.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="use-cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Use cases</p>
+      <h2>Where AI tends to pay off</h2>
+      <p>Typical starting points. Every engagement begins with your own context, not a template.</p>
+    </div>
+    <div class="grid g3">
+      <div class="use"><h3>Knowledge assistants</h3><p>Answers grounded in your own documents, policies and data.</p></div>
+      <div class="use"><h3>Document processing</h3><p>Extract, classify and route invoices, contracts and forms.</p></div>
+      <div class="use"><h3>Agentic workflows</h3><p>Agents that carry out multi-step tasks, with people approving key decisions.</p></div>
+      <div class="use"><h3>Customer and employee copilots</h3><p>Assistants embedded in the tools your teams already use.</p></div>
+      <div class="use"><h3>Forecasting and analytics</h3><p>Predictive models connected to planning and reporting.</p></div>
+      <div class="use"><h3>Process automation</h3><p>Replace brittle manual steps with monitored, auditable AI.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap why">
+    <div class="sec-head" style="margin:0">
+      <p class="kicker">Why Augment Anything</p>
+      <h2>Human judgement, amplified by AI</h2>
+      <p>The name says it: we augment what your people and systems already do. AI agents handle the scale and speed, and experienced people stay accountable for the outcome.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><h3>Senior expertise, hands-on</h3><p>You work directly with the person designing and building your solution.</p></div>
+      <div class="pillar"><h3>Agents with guardrails</h3><p>Autonomy where it helps, human approval where it matters, and clear audit trails.</p></div>
+      <div class="pillar"><h3>Outcomes over hype</h3><p>We start from a measurable business result and choose the simplest technology that delivers it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#8ceaf2">Get in touch</p>
+    <h2>Have a use case in mind?</h2>
+    <p>Tell us what you are trying to achieve. We will reply with honest thoughts on whether AI is the right tool and what a first step could look like.</p>
+    <a class="btn btn-red" href="mailto:hello@augmentanything.co.uk?subject=Enquiry%20from%20augmentanything.co.uk">Email us</a>
+    <a class="mail" href="mailto:hello@augmentanything.co.uk">hello@augmentanything.co.uk</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><b>Augment Anything Ltd</b></p>
+      <p>Registered office: London, England</p>
+    </div>
+    <div>
+      <p>© <span id="yr">2026</span> Augment Anything Ltd. All rights reserved.</p>
+      <p><a href="mailto:hello@augmentanything.co.uk">hello@augmentanything.co.uk</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.querySelector('.menu'),l=document.getElementById('navlist');
+  b.addEventListener('click',function(){
+    var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');
+  });
+  l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
